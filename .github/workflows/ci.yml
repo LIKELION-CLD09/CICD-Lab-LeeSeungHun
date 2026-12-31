@@ -35,6 +35,13 @@ jobs:
       - name: 3. Gradle 환경 및 의존성 캐시 설정
         uses: gradle/actions/setup-gradle@v6
 
+      - name: find gradlew
+
+        run: |
+          echo "PWD=$(pwd)"
+          ls -al
+          find . -maxdepth 4 -name "gradlew" -ls
+
       - name: 4. gradlew 실행 권한 및 줄바꿈 보정
         run: |
           ls -al gradlew

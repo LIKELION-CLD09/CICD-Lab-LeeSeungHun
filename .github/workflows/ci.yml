@@ -37,6 +37,7 @@ jobs:
 
       - name: 4. gradlew 실행 권한 및 줄바꿈 보정
         run: |
+          ls -al gradlew
           sed -i 's/\r$//' gradlew
           chmod +x gradlew
 

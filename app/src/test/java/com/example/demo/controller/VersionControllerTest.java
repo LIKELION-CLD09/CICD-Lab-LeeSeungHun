@@ -16,7 +16,7 @@ class VersionControllerTest {
 
     @Autowired
     private MockMvc mockMvc;
-
+    //
     @Test
     void versionEndpointReturnsOkAndVersionField() throws Exception {
         mockMvc.perform(get("/api/version"))

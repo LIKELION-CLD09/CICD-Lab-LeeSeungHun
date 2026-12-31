@@ -4,12 +4,12 @@ on:
   push:
     branches: [main]
     paths:
-      - "app/**"
+      - "demo/**"
       - ".github/workflows/ci.yml"
   pull_request:
     branches: [main]
     paths:
-      - "app/**"
+      - "demo/**"
       - ".github/workflows/ci.yml"
   workflow_dispatch:
 
@@ -20,7 +20,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: app
+        working-directory: demo
 
     steps:
       - name: 1. 소스 코드 체크아웃

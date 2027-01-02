@@ -32,7 +32,7 @@ jobs:
       - name: Gradle 캐시 설정
         uses: gradle/actions/setup-gradle@v6
 
-      - name: gradlew 권한 보정 및 JUnit 테스트 실행
+      - name: gradlew 권한 보정 및 JUnit 테스트 실행sd
         run: |
           sed -i 's/\r$//' gradlew
           chmod +x gradlew

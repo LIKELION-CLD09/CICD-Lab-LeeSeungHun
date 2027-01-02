@@ -47,6 +47,7 @@ jobs:
           context: ./app
           file: ./app/Dockerfile
           push: true
+          platforms: linux/arm64
           build-args: |
             APP_VERSION=${{ steps.vars.outputs.sha_tag }}
           tags: |

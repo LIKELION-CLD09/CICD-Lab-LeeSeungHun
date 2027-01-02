@@ -29,7 +29,7 @@ public class VersionController {
         Map<String, Object> response = new LinkedHashMap<>();
         response.put("version", appVersion);
         response.put("color", appColor);
-        response.put("message", "Hello f rom v1 Release!");
+        response.put("message", "Auto Deployed via GitHub Actions + GHCR + Argo CD!");
         response.put("hostname", hostname);
         response.put("timestamp", LocalDateTime.now().toString());
         return response;

@@ -1,4 +1,4 @@
-name: Full CI/CD Pipeline (Test -> GHCR -> GitOps)
+name: Full CI/CD Pipeline (Test -> GHCR -> GitOp)
 
 on:
   push:
